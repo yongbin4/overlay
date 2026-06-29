@@ -1,9 +1,9 @@
 // Strict JSON schemas for each agent (generic generative-UI overlay).
 //
-// Cerebras strict json_schema rule (gpt-oss-*): EVERY object must set additionalProperties:false
-// AND list EVERY property in `required`. Optionality = allowing "" / [] / 0 / null, not omitting
-// keys. Gemma runs in json_object mode (schema not enforced) so the server coerce* layer repairs
-// shape; these schemas exist for the strict-mode models and as documentation of the contract.
+// Cerebras strict json_schema rule (Gemma 4 31B + gpt-oss-*): EVERY object must set
+// additionalProperties:false AND list EVERY property in `required`. Optionality = allowing
+// "" / [] / 0 / null, not omitting keys. These schemas constrain Gemma's output via strict mode;
+// the server coerce* layer is a belt-and-suspenders repair for any field-name variance that slips through.
 
 const str = { type: 'string' };
 const num = { type: 'number' };

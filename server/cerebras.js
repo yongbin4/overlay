@@ -1,12 +1,17 @@
 import Cerebras from '@cerebras/cerebras_cloud_sdk';
 
-// Default confirmed-working model on Cerebras. Swap to a Gemma preview model with ONE env var:
+// Gemma 4 31B on Cerebras is the model this project is built around. Override with one env var:
 //   MODEL=gemma-4-31b   (or CEREBRAS_MODEL=gemma-4-31b)
-export const MODEL = process.env.MODEL ?? process.env.CEREBRAS_MODEL ?? 'gpt-oss-120b';
+export const MODEL = process.env.MODEL ?? process.env.CEREBRAS_MODEL ?? 'gemma-4-31b';
 
-// gpt-oss-* supports strict json_schema response_format. Preview/other models may not — gate it
-// so we fall back to plain json_object mode (still forces valid JSON, just no schema enforcement).
-export const SUPPORTS_JSON_SCHEMA = MODEL.startsWith('gpt-oss');
+// Gemma 4 31B and gpt-oss-* both support strict json_schema response_format on Cerebras (strict: true
+// constrains output to our JSON schema). If you point MODEL at something that lacks it, set
+// SUPPORTS_JSON_SCHEMA=0 to fall back to plain json_object mode (still valid JSON, no schema enforcement);
+// the orchestrator's coercion layer repairs field-name variance either way.
+export const SUPPORTS_JSON_SCHEMA =
+  process.env.SUPPORTS_JSON_SCHEMA === '0'
+    ? false
+    : MODEL.startsWith('gemma-4') || MODEL.startsWith('gpt-oss');
 
 const API_KEY = process.env.CEREBRAS_API_KEY;
 
