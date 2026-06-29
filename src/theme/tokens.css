@@ -1,0 +1,57 @@
+:root {
+  /* base palette — deep premium dark */
+  --bg-0: #07080c;
+  --bg-1: #0d0f16;
+  --bg-2: #141826;
+  --bg-3: #1b2030;
+  --card: rgba(255, 255, 255, 0.045);
+  --card-strong: rgba(255, 255, 255, 0.08);
+  --stroke: rgba(255, 255, 255, 0.09);
+  --stroke-strong: rgba(255, 255, 255, 0.16);
+
+  --txt-0: #f4f6fb;
+  --txt-1: #aeb6c8;
+  --txt-2: #6b7488;
+
+  /* accent / brand */
+  --brand: #7c5cff;
+  --brand-2: #a98bff;
+  --brand-glow: rgba(124, 92, 255, 0.45);
+
+  /* risk */
+  --green: #2fd17a;
+  --amber: #ffb02e;
+  --red: #ff4d5e;
+  --green-dim: rgba(47, 209, 122, 0.16);
+  --amber-dim: rgba(255, 176, 46, 0.16);
+  --red-dim: rgba(255, 77, 94, 0.16);
+
+  /* resource lane colors */
+  --lane-oven: #ff7a45;
+  --lane-burner: #ff4d5e;
+  --lane-counter: #38bdf8;
+  --lane-blender: #2fd17a;
+  --lane-cook: #a98bff;
+
+  /* spacing + radius */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --pad: 16px;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.35);
+
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.tabnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
