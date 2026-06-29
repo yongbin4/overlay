@@ -23,12 +23,15 @@ Type one line about anything with a deadline — a workout, moving day, an exam 
 
 ## ✨ Demo
 
-> _Add a screenshot or GIF here before submitting — drop a file in `docs/` and reference it:_
-> `![Overlay demo](docs/demo.gif)`
->
-> _Suggested: record the 5‑step runbook below (Workout → refine → wait for nudge → reset → Exam) as a ~30s GIF._
+<div align="center">
 
-🔗 **Live demo / video:** _add your Loom / YouTube / deployed URL here_
+### ▶️ [Watch the demo video](https://drive.google.com/file/d/1C-8jX0NVC_glaQOO3BNAwAKokpnT2a5q/view?usp=sharing)
+
+_Click to watch Overlay build a control panel from a single line, refine it on command, and nudge you as the clock runs down._
+
+</div>
+
+🔗 **Video:** https://drive.google.com/file/d/1C-8jX0NVC_glaQOO3BNAwAKokpnT2a5q/view?usp=sharing
 
 ---
 
